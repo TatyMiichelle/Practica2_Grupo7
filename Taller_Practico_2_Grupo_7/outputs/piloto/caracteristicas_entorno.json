@@ -1,0 +1,11 @@
+{
+  "sistema": "Windows-10-10.0.26300-SP0",
+  "procesador": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+  "cpu_logicas": 8,
+  "python": "3.11.8 (tags/v3.11.8:db85d51, Feb  6 2024, 22:03:32) [MSC v.1937 64 bit (AMD64)]",
+  "numpy": "2.4.6",
+  "pandas": "2.3.3",
+  "intensidad": 150,
+  "repeticiones": 1,
+  "sha256_datos": "18091ff55ea4fb44643553edd024cc26197470b145c0c672e2458916d9e66015"
+}

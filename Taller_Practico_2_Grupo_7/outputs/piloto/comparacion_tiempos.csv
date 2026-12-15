@@ -1,0 +1,3 @@
+metodo,registros,procesos,segundos,diferencia_segundos,speedup,eficiencia_pct,observacion
+Secuencial,1000,1,0.06580620000022464,0.0,1.0,100.0,Referencia
+Paralelo CPU,1000,2,0.6184469999998328,-0.5526407999996081,0.10640556102664,5.320278051332,Mayor tiempo
